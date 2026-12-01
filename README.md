@@ -7,3 +7,4 @@ A Student Mark Management System developed using Java, Spring Boot, REST API, My
 # [SEARCH TOP SCORE](https://github.com/vighneshpoojary/Student-Mark-Management-System/blob/main/seacrh%20by%20top%20score.png)
 # [SEARCH BY MARKS](https://github.com/vighneshpoojary/Student-Mark-Management-System/blob/main/search%20by%20marks.png)
 # [SEARCH BY SUBJECT](https://github.com/vighneshpoojary/Student-Mark-Management-System/blob/main/search%20by%20subjeect.png)
+# [EDIT STUDENT DETAILS](https://github.com/vighneshpoojary/Student-Mark-Management-System/blob/main/edit.png)
