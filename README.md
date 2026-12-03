@@ -22,6 +22,85 @@ A web-based Student Mark Management System developed using Java, Spring Boot, RE
 - Clear search filters when displaying all records.
 - Responsive and user-friendly interface.
 
+
+## Project Structure
+
+The project is organized into frontend, backend, and database components following a layered architecture.
+
+```text
+StudentMarkManagementSystem/
+│
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/example/studentmarks/
+│   │   │       │
+│   │   │       ├── controller/
+│   │   │       │   └── MarkController.java
+│   │   │       │
+│   │   │       ├── dto/
+│   │   │       │   └── StudentMarkDTO.java
+│   │   │       │
+│   │   │       ├── entity/
+│   │   │       │   └── StudentMark.java
+│   │   │       │
+│   │   │       ├── repository/
+│   │   │       │   └── MarkRepository.java
+│   │   │       │
+│   │   │       ├── service/
+│   │   │       │   ├── MarkService.java
+│   │   │       │   └── MarkServiceImpl.java
+│   │   │       │
+│   │   │       └── StudentMarkManagementApplication.java
+│   │   │
+│   │   └── resources/
+│   │       ├── static/
+│   │       │   ├── css/
+│   │       │   │   └── style.css
+│   │       │   │
+│   │       │   ├── js/
+│   │       │   │   └── app.js
+│   │       │   │
+│   │       │   └── index.html
+│   │       │
+│   │       └── application.properties
+│   │
+│   └── test/
+│
+├── database/
+│   └── student_marks.sql
+│
+├── screenshots/
+│
+├── pom.xml
+│
+├── mvnw
+├── mvnw.cmd
+│
+├── .gitignore
+│
+└── README.md
+```
+
+### Folder Description
+
+| Folder / File | Description |
+|---|---|
+| `controller/` | Handles REST API requests. |
+| `dto/` | Contains data transfer objects and validation rules. |
+| `entity/` | Defines the Student Mark database entity. |
+| `repository/` | Handles database operations using Spring Data JPA. |
+| `service/` | Contains business logic and application operations. |
+| `static/css/` | Contains frontend styling. |
+| `static/js/` | Handles frontend interactions and API communication. |
+| `static/index.html` | Main user interface. |
+| `application.properties` | Contains application and database configuration. |
+| `database/` | Contains SQL database scripts. |
+| `screenshots/` | Contains application and API testing screenshots. |
+| `pom.xml` | Manages Maven dependencies and project configuration. |
+
+
+
 ## Technologies Used
 
 **Frontend**
